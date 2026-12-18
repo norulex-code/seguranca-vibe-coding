@@ -25,7 +25,7 @@ Respostas ao usuário: curtas, sem jargão (se usar um termo técnico, explique 
 
 **4. Entrada é hostil.** Valide no servidor; nunca confie em preço, papel ou identidade vindos do navegador. SQL parametrizado, saída escapada (XSS), CSRF, CORS restrito, rate limit em login e formulários. Upload: tipo e tamanho limitados, conteúdo real verificado, nome aleatório, guardado fora da pasta pública, nunca executado. IA dentro do produto: trate texto de usuário/documento como dado, não como instrução.
 
-**5. Login e sessão.** Prefira login pronto e confiável a senha própria (se o usuário tiver uma skill de login padrão, como `login-google-seguro`, use-a quando houver login). Senha própria: só bcrypt/argon2. HTTPS, cookies `HttpOnly`/`Secure`/`SameSite`, cabeçalhos de segurança, redefinição de senha de uso único e curta.
+**5. Login e sessão.** Prefira login pronto e confiável a senha própria. Se o usuário tiver uma skill de login padrão (como `login-google-seguro`), use-a quando o projeto já tem ou pediu login; quando o login só é necessário para proteger um painel interno pequeno que ele não pediu, faça a proteção mais simples que seja segura e ofereça o login completo como próximo passo. Senha própria: só bcrypt/argon2. HTTPS, cookies `HttpOnly`/`Secure`/`SameSite`, cabeçalhos de segurança, redefinição de senha de uso único e curta.
 
 **6. Configuração e dependências.** Debug desligado em produção, erro genérico para o visitante. Dependências mantidas e auditadas (`npm audit`, `pip-audit`), sem pacotes sobrando. Nada exposto publicamente: `.env`, `.git`, backups, banco. Supabase/Firebase: RLS/regras ligadas; chave de serviço nunca no front. Hospedagem gratuita com disco efêmero não serve para guardar arquivos de clientes.
 
