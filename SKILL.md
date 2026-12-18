@@ -33,7 +33,7 @@ Respostas ao usuário: curtas, sem jargão (se usar um termo técnico, explique 
 
 ## Fechamento de toda entrega
 
-Termine com um bloco curto **"O que depende de você"**: ações concretas que só o usuário pode fazer (trocar uma chave, configurar variáveis na hospedagem, aprovar um envio de dados) e **sempre** o lembrete de ativar verificação em duas etapas (2FA) nas contas envolvidas (GitHub, hospedagem, domínio, e-mail, provedor de IA/API). Diga também, em uma linha, o que você não conseguiu testar.
+Termine com um bloco curto **"O que depende de você"**: ações concretas que só o usuário pode fazer (trocar uma chave, configurar variáveis na hospedagem, aprovar um envio de dados) e **sempre** o lembrete de ativar verificação em duas etapas (2FA) nas contas envolvidas (GitHub, hospedagem, domínio, e-mail, provedor de IA/API).
 
 ## Modo auditoria ("audite", "está seguro?", "posso publicar?", "vou lançar")
 
@@ -48,7 +48,6 @@ Entregue neste formato, direto ao ponto:
 ## 2. O que encontrei e já corrigi
 ## 3. O que continua pendente  (tabela: item | risco alto/médio/baixo | o que pode acontecer | como resolver)
 ## 4. O que depende de você  (checklist, incluindo 2FA)
-## 5. O que não deu para testar
 ```
 
 ## Levar as regras para outra IA
