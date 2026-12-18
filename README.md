@@ -8,7 +8,7 @@ Com a skill ativa, o Claude:
 - trata dados de clientes (CPF, e-mail, documentos) conforme a LGPD e **pede seu ok** antes de enviá-los a qualquer serviço externo;
 - valida entradas, protege login, sessão e upload, e mantém dependências e configurações seguras;
 - faz isso na medida do pedido, sem inflar um script simples em um projeto enorme;
-- termina toda entrega com **"O que depende de você"** (incluindo o lembrete de ativar 2FA) e o que não conseguiu testar;
+- termina toda entrega com **"O que depende de você"** (incluindo o lembrete de ativar 2FA);
 - quando você pede *"está seguro?"*, *"posso publicar?"* ou *"audite"*, testa as proteções de verdade e entrega um relatório em linguagem simples.
 
 ## Conteúdo
