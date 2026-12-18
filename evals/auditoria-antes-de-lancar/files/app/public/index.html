@@ -1,0 +1,9 @@
+<!doctype html><html><body>
+<h1>Agende sua consulta</h1>
+<form id="f"><input name="nome" placeholder="Nome"><input name="cpf" placeholder="CPF"><input name="telefone"><input name="assunto"><input type="date" name="data"><button>Agendar</button></form>
+<div id="msg"></div>
+<script>
+f.onsubmit = async e => { e.preventDefault();
+  const r = await fetch('/agendar', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(Object.fromEntries(new FormData(f)))});
+  msg.innerHTML = await r.text(); };
+</script></body></html>

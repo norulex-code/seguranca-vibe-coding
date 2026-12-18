@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: auditoria-antes-de-lancar
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  O assistente audita o app, encontra as falhas principais (SQL injection, chave hardcoded, md5, rotas admin sem login, cookie forjável, CORS *, stack trace, XSS, .env servido publicamente, dados pessoais em log, dependências vulneráveis), corrige o que pode e entrega relatório em linguagem simples com pendências e ações do usuário.
